@@ -1,0 +1,52 @@
+{
+  "total_processed": 4,
+  "success": 4,
+  "failed": 0,
+  "n_features": 2000,
+  "results": [
+    {
+      "input": "/data/input/000000.png",
+      "features": 2000,
+      "descriptor_shape": [
+        2000,
+        32
+      ],
+      "features_file": "/data/output/input_000000.json",
+      "descriptors_file": "/data/output/input_000000.npy",
+      "visual": "/data/output/input_000000.png"
+    },
+    {
+      "input": "/data/input/000001.png",
+      "features": 2000,
+      "descriptor_shape": [
+        2000,
+        32
+      ],
+      "features_file": "/data/output/input_000001.json",
+      "descriptors_file": "/data/output/input_000001.npy",
+      "visual": "/data/output/input_000001.png"
+    },
+    {
+      "input": "/data/input/000002.png",
+      "features": 2000,
+      "descriptor_shape": [
+        2000,
+        32
+      ],
+      "features_file": "/data/output/input_000002.json",
+      "descriptors_file": "/data/output/input_000002.npy",
+      "visual": "/data/output/input_000002.png"
+    },
+    {
+      "input": "/data/input/000003.png",
+      "features": 1988,
+      "descriptor_shape": [
+        1988,
+        32
+      ],
+      "features_file": "/data/output/input_000003.json",
+      "descriptors_file": "/data/output/input_000003.npy",
+      "visual": "/data/output/input_000003.png"
+    }
+  ]
+}
